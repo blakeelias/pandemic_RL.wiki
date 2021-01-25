@@ -24,3 +24,10 @@ Starting with 10 cases:
 ```
 
 Having 5 cases per day does the best.
+
+
+# Different Starting Number Infected
+
+```
+python main.py --num_population 10000 --hospital_capacity_proportion 0.2 --initial_fraction_infected 0.1  --imported_cases_per_step_range 0 --powers 1.0 --action_frequency 1 --tags no_clipping --horizon 96 --distr_family poisson --policy-comparison --no-policy-optimization --dynamics SIR
+```
