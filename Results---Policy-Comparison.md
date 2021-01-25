@@ -1,3 +1,5 @@
+# R-based policy
+
 Run:
 ```
 python main.py --num_population 10000 --hospital_capacity_proportion 0.1  --imported_cases_per_step_range 0 --powers 1.0 --action_frequency 1 --tags no_clipping --horizon 96 --distr_family poisson --policy-comparison --no-policy-optimization --dynamics SIR
@@ -10,3 +12,12 @@ Results:
 ```
 
 Of all fixed `R` values, `R=1` gives best overall reward.
+
+
+# Target Case-based Policy
+
+```
+>>> target_cases = [5, 10, 100, 200, 500]
+>>> list(zip(target_cases, values))
+[(5, -2264.571428571429), (10, -6521.23376623377), (100, -8739.323232323237), (200, -8130.69696969697), (500, -7986.484848484849)]
+```
