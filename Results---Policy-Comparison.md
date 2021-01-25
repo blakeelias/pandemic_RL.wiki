@@ -34,3 +34,10 @@ Starting with 1,000 infections / day (out of 10,000 population).
 python main.py --num_population 10000 --hospital_capacity_proportion 0.2 --initial_fraction_infected 0.1  --imported_cases_per_step_range 0 --powers 1.0 --action_frequency 1 --tags no_clipping --horizon 96 --distr_family poisson --policy-comparison --no-policy-optimization --dynamics SIR
 ```
 
+Result:
+```
+>>> list(zip(possible_case_levels, values))
+[(5, -7337.673881673889), (10, -7748.057720057726), (100, -8980.212121212127), (200, -8326.727272727274), (500, -8092.0)]
+```
+
+Getting down to 500, 200, or 100 cases gets progressively worse... But then getting down to 10 or 5 cases gets progressively better.
