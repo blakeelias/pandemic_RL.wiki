@@ -40,4 +40,14 @@ Result:
 [(5, -7337.673881673889), (10, -7748.057720057726), (100, -8980.212121212127), (200, -8326.727272727274), (500, -8092.0)]
 ```
 
+```
+>>> possible_case_levels = [5, 10, 20, 50, 100, 200, 500, 1000]
+>>> dict(zip(possible_case_levels, values)
+... )
+{5: -3819.282828282829, 10: -8060.894660894669, 20: -7872.282828282836, 50: -8985.757575757583, 100: -9249.454545454548, 200: -8082.666666666668, 500: -8280.666666666668, 1000: -8599.151515151516}
+
+```
+
 Getting down to 500, 200, or 100 cases gets progressively worse... But then getting down to 10 or 5 cases gets progressively better.
+
+Stochasticity is messing with the results a bit. Should make it deterministic.
