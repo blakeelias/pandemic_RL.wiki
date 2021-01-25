@@ -15,9 +15,12 @@ Of all fixed `R` values, `R=1` gives best overall reward.
 
 
 # Target Case-based Policy
+Starting with 10 cases:
 
 ```
 >>> target_cases = [5, 10, 100, 200, 500]
 >>> list(zip(target_cases, values))
 [(5, -2264.571428571429), (10, -6521.23376623377), (100, -8739.323232323237), (200, -8130.69696969697), (500, -7986.484848484849)]
 ```
+
+Having 5 cases per day does the best.
