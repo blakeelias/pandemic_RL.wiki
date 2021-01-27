@@ -51,3 +51,10 @@ Result:
 Getting down to 500, 200, or 100 cases gets progressively worse... But then getting down to 10 or 5 cases gets progressively better.
 
 Stochasticity is messing with the results a bit. Should make it deterministic.
+
+
+# Main Comparison
+
+Elimination, under-control, or do-nothing:
+
+{'cases=0': -3982.0, 'cases=10': -8023.670995671004, 'cases=100': -9115.45454545455, 'cases=1000': -8486.151515151516, 'do nothing': -9995.0}
